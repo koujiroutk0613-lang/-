@@ -68,6 +68,10 @@ https://health-reset-note.com/adhd%e5%82%be%e5%90%91%e3%81%8c%e3%81%82%e3%82%8b%
 
 ポイントは、**手や体を使って、夢中になれること**だと思います。スマホを置いて、別のことに意識を向けているあいだに、時間が過ぎていく。そして気づいたら返信が来ている、ということも多いです。
 
+料理には、圧力鍋を使っています。カレーや鍋料理がかなり作りやすくなって、料理のハードルが下がりました。私が使っているのは、パール金属の2.5Lの圧力鍋です。
+
+<!-- START MoshimoAffiliateEasyLink --><script type="text/javascript">(function(b,c,f,g,a,d,e){b.MoshimoAffiliateObject=a;b[a]=b[a]||function(){arguments.currentScript=c.currentScript||c.scripts[c.scripts.length-2];(b[a].q=b[a].q||[]).push(arguments)};c.getElementById(a)||(d=c.createElement(f),d.src=g,d.id=a,e=c.getElementsByTagName("body")[0],e.appendChild(d))})(window,document,"script","//dn.msmstatic.com/site/cardlink/bundle.js?20220329","msmaflink");msmaflink({"n":"パール金属 圧力鍋 2.5L ステンレス鋼 IH対応 3層底 切り替え式 レシピ付 クイックエコ H-5039","b":"パール金属(PEARL METAL)","t":"H-5039","d":"https:\/\/m.media-amazon.com","c_p":"\/images\/I","p":["\/31sPHMeDO0L._SL500_.jpg","\/51YsotFdPTL._SL500_.jpg","\/51jzwqqWRtL._SL500_.jpg","\/41UtjURZu0S._SL500_.jpg","\/51YnNQFjMfL._SL500_.jpg","\/51QfhJudJ2L._SL500_.jpg","\/41gGa1oc1hL._SL500_.jpg","\/41ivEWoNm2L._SL500_.jpg","\/41zMCLTbxSL._SL500_.jpg","\/41SfNgXuRlL._SL500_.jpg","\/41vvnMOCsiL._SL500_.jpg","\/41HNdAGQz7L._SL500_.jpg","\/51nYQ+QPaTL._SL500_.jpg","\/41az3yziltL._SL500_.jpg","\/41fsO3c7OOL._SL500_.jpg"],"u":{"u":"https:\/\/www.amazon.co.jp\/dp\/B000BY6EWS","t":"amazon","r_v":""},"v":"2.1","b_l":[{"id":1,"u_tx":"Amazonで見る","u_bc":"#f79256","u_url":"https:\/\/www.amazon.co.jp\/dp\/B000BY6EWS","a_id":5660584,"p_id":170,"pl_id":27060,"pc_id":185,"s_n":"amazon","u_so":1},{"id":2,"u_tx":"楽天市場で見る","u_bc":"#f76956","u_url":"https:\/\/search.rakuten.co.jp\/search\/mall\/%E3%83%91%E3%83%BC%E3%83%AB%E9%87%91%E5%B1%9E%20%E5%9C%A7%E5%8A%9B%E9%8D%8B%202.5L%20%E3%82%B9%E3%83%86%E3%83%B3%E3%83%AC%E3%82%B9%E9%8B%BC%20IH%E5%AF%BE%E5%BF%9C%203%E5%B1%A4%E5%BA%95%20%E5%88%87%E3%82%8A%E6%9B%BF%E3%81%88%E5%BC%8F%20%E3%83%AC%E3%82%B7%E3%83%94%E4%BB%98%20%E3%82%AF%E3%82%A4%E3%83%83%E3%82%AF%E3%82%A8%E3%82%B3%20H-5039\/","a_id":5660575,"p_id":54,"pl_id":27059,"pc_id":54,"s_n":"rakuten","u_so":2}],"eid":"Ok7dn","s":"s"});</script><div id="msmaflink-Ok7dn">リンク</div><!-- MoshimoAffiliateEasyLink END -->
+
 運動を続けるようになった話は、こちらに書いています。
 
 https://health-reset-note.com/%e9%9b%86%e4%b8%ad%e5%8a%9b%e3%81%8c%e7%b6%9a%e3%81%8b%e3%81%aa%e3%81%84%e8%87%aa%e5%88%86%e3%81%8c%e3%80%81%e9%81%8b%e5%8b%95%e3%82%92%e7%b6%9a%e3%81%91%e3%82%8b%e3%82%88%e3%81%86%e3%81%ab%e3%81%aa/
@@ -89,6 +93,12 @@ https://health-reset-note.com/%e9%9b%86%e4%b8%ad%e5%8a%9b%e3%81%8c%e7%b6%9a%e3%8
 返信が遅いと、どうしても不安になります。それは、不安症の私にとって、ある意味しかたのないことなのかもしれません。
 
 でも、**返信の遅さは、相手の気持ちの証拠ではありません。**相手には相手のペースや生活があります。そして、相手の気持ちは、私がスマホを何度見ても変えられない。だからこそ、スマホを置いて、自分の時間を過ごす。それが、今の私にできるいちばんいい付き合い方だと思っています。
+
+LINEのやり取りで不安になりやすい人は、直接会って話せる婚活パーティーや街コンも合うかもしれません。私も参加したことのあるIBJの婚活パーティー・街コンは、こちらから探せます。
+
+<a href="https://px.a8.net/svt/ejp?a8mat=4BGAUZ+G23X6A+4MPE+61C2P" rel="nofollow">
+<img border="0" width="300" height="250" alt="" src="https://www27.a8.net/svt/bgt?aid=261101051971&wid=001&eno=01&mid=s00000021605001014000&mc=1"></a>
+<img border="0" width="1" height="1" src="https://www18.a8.net/0.gif?a8mat=4BGAUZ+G23X6A+4MPE+61C2P" alt="">
 
 2回目のデートでも、返信の遅さで考えすぎてしまった話を書いています。
 
